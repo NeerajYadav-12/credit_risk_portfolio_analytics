@@ -1,0 +1,39 @@
+
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+secrets.toml
+.streamlit/secrets.toml
+.streamlit/credentials.toml
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Regenerable pipeline outputs
+data/processed/
+models/*.joblib
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
